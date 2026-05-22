@@ -1,0 +1,7 @@
+pyproject.toml
+thesis_mcp.egg-info/PKG-INFO
+thesis_mcp.egg-info/SOURCES.txt
+thesis_mcp.egg-info/dependency_links.txt
+thesis_mcp.egg-info/entry_points.txt
+thesis_mcp.egg-info/requires.txt
+thesis_mcp.egg-info/top_level.txt

@@ -1,0 +1,6 @@
+.venv/
+.env
+data/thesis.json
+data/papers.db
+__pycache__/
+*.pyc

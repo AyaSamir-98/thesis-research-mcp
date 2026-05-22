@@ -1,0 +1,12 @@
+[project]
+name = "thesis-mcp"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=1.27.1",
+    "python-dotenv>=1.2.2",
+    "semanticscholar>=0.12.0",
+]
+
+[project.scripts]
+thesis-mcp = "serever:main"

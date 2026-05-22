@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: thesis-mcp
+Version: 0.1.0
+Requires-Python: >=3.11
+Requires-Dist: mcp[cli]>=1.27.1
+Requires-Dist: python-dotenv>=1.2.2
+Requires-Dist: semanticscholar>=0.12.0
